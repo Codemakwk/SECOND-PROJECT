@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.6; }
+header, footer { background: #f4f4f4; padding: 1rem; }
+nav a { margin-right: 1rem; text-decoration: none; color: #2e6cff; }
+article { border-bottom: 1px solid #ddd; margin-bottom: 1.5rem; padding-bottom: 1rem; }
+h2 { color: #333; }
+main {
+  display: flex; /* puts posts and sidebar side by side */
+}
+section {
+  flex: 3; /* bigger space for posts */
+}
+aside {
+  flex: 1; /* smaller space for sidebar */
+  margin-left: 20px;
+  background: #f4f4f4;
+  padding: 1rem;
+}
+a:hover { color: #ff6600; }
